@@ -1,0 +1,184 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #4a9fd4;
+}
+
+
+.contenedor1 {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #0c4978;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+header {
+    background-color: #07baeb;
+    border-radius: 4px;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 200%;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    color: #eb4909;
+}
+
+header p {
+    font-size: 1.4em;
+    color: #000;
+}
+
+/* ===== NAV ===== */
+nav {
+    background-color: #0e659f;
+    border-radius: 20px;
+    padding: 15px 20px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #eee9e9;
+    font-weight: bold;
+    font-size: 1.1em;
+    padding: 8px 20px;
+    display: inline-block;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+    color: greenyellow;
+}
+
+/* ===== CONTENIDO CENTRAL ===== */
+.contenido-central {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+/* ===== SECTION ===== */
+section {
+    background-color: #576367;
+    border-radius: 15px;
+    padding: 20px;
+    flex: 3;
+    text-align: center;
+}
+
+section h2 {
+    color: #e66bbd;
+    font-size: 1.9em;
+    margin-bottom: 20px;
+}
+
+/* ===== ARTICLES ===== */
+article {
+    background-color: #87b4ef;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+article h3 {
+    font-size: 1.4em;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+article p {
+    font-size: 1.15em;
+    color: #000;
+    line-height: 1.5;
+}
+
+/* ===== ASIDE ===== */
+aside {
+    background-color: #69cdd4;
+    border-radius: 15px;
+    padding: 20px;
+    flex: 1;
+    text-align: center;
+}
+
+aside h3 {
+    font-size: 1.4em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+/* ===== BUSCADOR ===== */
+.buscador {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.buscador h4 {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #000;
+}
+
+.buscador input[type="text"] {
+    width: 100%;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1em;
+    outline: none;
+    background-color: #fff;
+    color: #555;
+}
+
+.buscador button {
+    background-color: #1a73c8;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 24px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.buscador button:hover {
+    background-color: #155fa0;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #394ca4d1;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+}
+
+footer p {
+    font-size: 1.2em;
+    color: #000;
+    line-height: 1.6;
+}
